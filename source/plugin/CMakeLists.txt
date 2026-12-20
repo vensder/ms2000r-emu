@@ -2,7 +2,7 @@
 if(APPLE)
     set(MS2K_PLUGIN_FORMATS VST3 AU)
 else()
-    set(MS2K_PLUGIN_FORMATS VST3)
+    set(MS2K_PLUGIN_FORMATS VST3 Standalone)
 endif()
 # MS2000R VST3 (phase 1; phase 2 = VST3-2: the vector panel editor, state in the project). Built only with -DMS2K_BUILD_VST3=ON, in its own build folder (build_vst).
 juce_add_plugin(MS2000R_VST
