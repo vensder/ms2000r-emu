@@ -3,7 +3,12 @@
 #include <cstdint>
 #include <vector>
 #include <cstdio>
+
+#ifdef _MSC_VER
 #include <intrin.h>
+#else
+#define _ReturnAddress() __builtin_return_address(0)
+#endif
 
 #include "jitasmjithelpers.h"
 #include "jittypes.h"
